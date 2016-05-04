@@ -3,15 +3,19 @@
 1. git clone
 1. install node
 1. install bower
+
+    ```
+npm install -g bower
+    ```
 1. Install npm modules
 
     ```
-npm i
+npm install
     ```
 1. Install bower modules
 
     ```
-bower i
+bower install
     ```
 1. Start the server
     ```
