@@ -8,6 +8,7 @@ npm install
 bower install
     ```
 1. Start the server
+
     ```
 node server/server.js
     ```
